@@ -1,0 +1,19 @@
+/* ===== ROOT BASE SETUP ===== */
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+  :root {
+    color-scheme: dark;
+    color: #e0e0e0;
+    background-color: #1a1a1a;
+  }
+}

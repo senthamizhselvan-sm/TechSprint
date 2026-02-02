@@ -1,0 +1,590 @@
+﻿/* ===== PRICE FIXING DETECTOR - MAIN STYLES ===== */
+/* Import responsive Microsoft Fluent Design styles */
+@import './responsive-styles.css';
+
+/* All styling is now handled by responsive-styles.css for consistency */
+/* Microsoft Fluent Design System implementation */
+/* Enhanced Map Component Styles */
+
+/* Location Status Card */
+.location-status-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.status-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.status-item:last-child {
+  margin-bottom: 0;
+}
+
+.status-item.loading {
+  background: #e3f2fd;
+  border: 1px solid #bbdefb;
+}
+
+.status-item.error {
+  background: #ffebee;
+  border: 1px solid #ffcdd2;
+}
+
+.status-item.success {
+  background: #e8f5e8;
+  border: 1px solid #c8e6c9;
+}
+
+.status-item.prompt {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.status-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.status-item.loading .status-icon {
+  background: #1976d2;
+  color: white;
+}
+
+.status-item.error .status-icon {
+  background: #d32f2f;
+  color: white;
+}
+
+.status-item.success .status-icon {
+  background: #2e7d32;
+  color: white;
+}
+
+.status-item.prompt .status-icon {
+  background: transparent;
+  font-size: 24px;
+}
+
+.status-content {
+  flex: 1;
+}
+
+.status-title {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.status-subtitle {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Filters Card */
+.filters-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+  margin-bottom: 16px;
+}
+
+.filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.view-toggle .btn {
+  flex: 1;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+/* Results Info */
+.results-info {
+  margin: 16px 0;
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Enhanced Map Container */
+.map-container {
+  margin: 16px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 2px solid #e0e0e0;
+}
+
+.map-placeholder {
+  margin: 16px 0;
+  padding: 40px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 2px dashed #e0e0e0;
+  text-align: center;
+}
+
+.map-popup {
+  text-align: center;
+  min-width: 200px;
+}
+
+.map-popup h3 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.map-popup p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.map-popup .btn {
+  margin-top: 8px;
+}
+
+/* Enhanced Shop List */
+.shops-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.shop-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.shop-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  border-color: #1976d2;
+}
+
+.shop-card:active {
+  transform: translateY(0);
+}
+
+.shop-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.shop-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.shop-icon {
+  width: 48px;
+  height: 48px;
+  background: #f8f9fa;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  color: #1976d2;
+  flex-shrink: 0;
+}
+
+.shop-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.shop-details h3 {
+  margin: 0 0 4px 0;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shop-category {
+  margin: 0 0 2px 0;
+  color: #1976d2;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.shop-address {
+  margin: 0;
+  color: #666;
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.shop-distance {
+  text-align: right;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+
+.distance {
+  color: #1976d2;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.tap-hint {
+  font-size: 10px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Enhanced Empty State */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  background: white;
+  border-radius: 12px;
+  border: 2px dashed #e0e0e0;
+  margin: 16px 0;
+}
+
+.empty-state p {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+}
+
+/* Mobile Optimizations for Map */
+@media (max-width: 767px) {
+  .location-status-card,
+  .filters-card {
+    margin: 12px 0;
+    padding: 12px;
+  }
+  
+  .status-item {
+    padding: 8px;
+    gap: 8px;
+  }
+  
+  .status-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+  }
+  
+  .status-title {
+    font-size: 14px;
+  }
+  
+  .status-subtitle {
+    font-size: 12px;
+  }
+  
+  .filter-group {
+    margin-bottom: 12px;
+  }
+  
+  .view-toggle {
+    margin-top: 12px;
+  }
+  
+  .view-toggle .btn {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .map-container {
+    margin: 12px 0;
+    height: 300px;
+  }
+  
+  .shops-list {
+    gap: 8px;
+    margin: 12px 0;
+  }
+  
+  .shop-card {
+    padding: 12px;
+  }
+  
+  .shop-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .shop-info {
+    width: 100%;
+  }
+  
+  .shop-distance {
+    align-self: flex-end;
+    text-align: right;
+    margin-left: 0;
+  }
+  
+  .shop-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 10px;
+  }
+  
+  .shop-details h3 {
+    font-size: 14px;
+  }
+  
+  .distance {
+    font-size: 14px;
+  }
+  
+  .tap-hint {
+    font-size: 9px;
+  }
+}
+
+/* Tablet Optimizations */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .view-toggle {
+    max-width: 300px;
+    margin: 16px auto 0;
+  }
+  
+  .shops-list {
+    max-width: 600px;
+    margin: 16px auto;
+  }
+  
+  .map-container {
+    max-width: 800px;
+    margin: 16px auto;
+  }
+}
+
+/* Desktop Optimizations */
+@media (min-width: 1024px) {
+  .location-status-card,
+  .filters-card {
+    max-width: 800px;
+    margin: 20px auto;
+  }
+  
+  .filters-card {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+  }
+  
+  .filter-group {
+    flex: 1;
+    margin-bottom: 0;
+  }
+  
+  .view-toggle {
+    margin-top: 0;
+    flex-shrink: 0;
+  }
+  
+  .shops-list {
+    max-width: 800px;
+    margin: 20px auto;
+  }
+  
+  .shop-content {
+    flex-direction: row;
+    align-items: center;
+  }
+  
+  .shop-distance {
+    margin-left: 12px;
+  }
+  
+  .map-container {
+    max-width: 800px;
+    margin: 20px auto;
+    height: 500px;
+  }
+  
+  .results-info {
+    max-width: 800px;
+    margin: 16px auto;
+  }
+}
+
+/* Loading Animation */
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.status-item.loading .status-icon {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Accessibility Improvements */
+.shop-card:focus {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+}
+
+.btn:focus {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .shop-card {
+    border: 2px solid #333;
+  }
+  
+  .shop-card:hover {
+    border-color: #1976d2;
+  }
+  
+  .status-item {
+    border-width: 2px;
+  }
+}
+/* ===== LEAFLET POPUP OVERRIDES FOR DARK THEME ===== */
+.leaflet-popup-content-wrapper {
+  background: #2d2d2d !important;
+  color: #ffffff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+  border: 1px solid #404040 !important;
+}
+
+.leaflet-popup-tip {
+  background: #2d2d2d !important;
+  border: 1px solid #404040 !important;
+}
+
+.leaflet-popup-close-button {
+  color: #ffffff !important;
+  font-size: 18px !important;
+  font-weight: bold !important;
+}
+
+.leaflet-popup-close-button:hover {
+  color: #4a9eff !important;
+}
+
+/* Dark theme for leaflet controls */
+.leaflet-control-zoom a {
+  background-color: #2d2d2d !important;
+  border: 1px solid #404040 !important;
+  color: #ffffff !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #404040 !important;
+  color: #4a9eff !important;
+}
+
+.leaflet-control-attribution {
+  background-color: rgba(45, 45, 45, 0.9) !important;
+  color: #e0e0e0 !important;
+  border-radius: 8px !important;
+  border: 1px solid #404040 !important;
+}
+
+.leaflet-control-attribution a {
+  color: #4a9eff !important;
+}
+
+/* Custom scrollbar for shops list */
+.shops-list-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.shops-list-container::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+
+.shops-list-container::-webkit-scrollbar-thumb {
+  background: #4a9eff;
+  border-radius: 4px;
+}
+
+.shops-list-container::-webkit-scrollbar-thumb:hover {
+  background: #3d8bfd;
+}
+
+/* Pulsing animation for user location */
+@keyframes locationPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(33, 150, 243, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 20px rgba(33, 150, 243, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(33, 150, 243, 0);
+  }
+}
+
+/* Apply pulsing effect to user location marker */
+.leaflet-marker-icon[src*="data:image/svg+xml"] {
+  animation: locationPulse 2s infinite;
+}
